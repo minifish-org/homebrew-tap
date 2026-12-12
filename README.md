@@ -12,7 +12,7 @@ open -a herdrlet
 ## Terminal client
 
 ```sh
-brew install minifish-org/tap/herdrlet-tui
+brew install --cask minifish-org/tap/herdrlet-tui
 herdrlet-tui
 ```
 
@@ -24,7 +24,7 @@ Run the command for the client you installed.
 
 ```sh
 brew upgrade --cask herdrlet
-brew upgrade herdrlet-tui
+brew upgrade --cask herdrlet-tui
 ```
 
 The desktop app can also check for updates at launch. Both packages use the signed and notarized downloads from [Herdrlet releases](https://github.com/minifish-org/herdrlet/releases).
