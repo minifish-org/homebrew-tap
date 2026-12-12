@@ -19,7 +19,7 @@ Install [Herdrlet](https://github.com/minifish-org/herdrlet) on an Apple Silicon
 
 ```sh
 brew install --cask minifish-org/tap/herdrlet
-open -a herdrlet
+open -a Herdrlet
 ```
 
 ### Terminal client

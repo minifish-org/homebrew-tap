@@ -1,6 +1,6 @@
 cask "herdrlet" do
-  version "0.1.2"
-  sha256 "fe5ea694d5d09a172b95a24a763140b13b83acc24837070f343ed630c5cdf00c"
+  version "0.1.3"
+  sha256 "064cb8f9316815544584683b9629dc9d1a159cec63934ba200e7a4d3ed5d9940"
 
   url "https://github.com/minifish-org/herdrlet/releases/download/v#{version}/herdrlet-v#{version}-macos-arm64.zip"
   name "Herdrlet"
@@ -11,5 +11,5 @@ cask "herdrlet" do
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
-  app "herdrlet.app"
+  app "Herdrlet.app"
 end
