@@ -1,6 +1,6 @@
 cask "herdrlet-tui" do
-  version "0.1.4"
-  sha256 "c81589f0fb07e03e1a0be42b68a44b36661db6b1280f7325309448c6b0b7ba12"
+  version "0.1.5"
+  sha256 "6ae90846f64210914162ee0a409e3d781085b5cd2a0b32d1c3817c6913bccecc"
 
   url "https://github.com/minifish-org/herdrlet/releases/download/v#{version}/herdrlet-tui-v#{version}-macos-arm64.tar.gz"
   name "Herdrlet TUI"
