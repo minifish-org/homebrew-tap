@@ -1,6 +1,6 @@
 cask "herdrlet" do
-  version "0.1.9"
-  sha256 "f1febf152254e884413fa52dc613dcef408d3efb5794dea5cea511d8bf3a05f0"
+  version "0.1.10"
+  sha256 "fa0d6ea3c4a0d2419666ccc4f809332fbdc807d46d267ed97644a2c04dd4fc16"
 
   url "https://github.com/minifish-org/herdrlet/releases/download/v#{version}/herdrlet-v#{version}-macos-arm64.zip"
   name "Herdrlet"
